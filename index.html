@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Grid Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <input type="text" class="output-display" id="display" disabled value="0">
+        
+        <div class="keypad-grid">
+            <button class="key utility-key" data-type="clear">AC</button>
+            <button class="key utility-key" data-type="backspace">DEL</button>
+            <button class="key operator-key" data-op="/">&#247;</button> <button class="key operator-key" data-op="*">&#215;</button> <button class="key number-key" data-val="7">7</button>
+            <button class="key number-key" data-val="8">8</button>
+            <button class="key number-key" data-val="9">9</button>
+            <button class="key operator-key" data-op="-">-</button>
+            
+            <button class="key number-key" data-val="4">4</button>
+            <button class="key number-key" data-val="5">5</button>
+            <button class="key number-key" data-val="6">6</button>
+            <button class="key operator-key" data-op="+">+</button>
+            
+            <button class="key number-key" data-val="1">1</button>
+            <button class="key number-key" data-val="2">2</button>
+            <button class="key number-key" data-val="3">3</button>
+            <button class="key equals-key" data-type="equals">=</button>
+            
+            <button class="key number-key wide-key" data-val="0">0</button>
+            <button class="key number-key" data-val=".">.</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
